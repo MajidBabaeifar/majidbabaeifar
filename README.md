@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Majid Babaeifar, Software Engineer in Bamberg, Germany" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MajidBabaeifar/majidbabaeifar/main/assets/header-dark.svg">
+  <img src="https://raw.githubusercontent.com/MajidBabaeifar/majidbabaeifar/main/assets/header-light.svg" alt="Majid Babaeifar, Software Engineer in Bamberg, Germany" width="100%">
 </picture>
 
 [![Website](https://img.shields.io/badge/majidbabaeifar.com-2456D6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://majidbabaeifar.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/majidbabaeifar)
@@ -10,8 +10,8 @@
 **Software Factory as Code.** Towercab runs a team of Claude Code agents through a workflow you keep as YAML in your repository, and stops for your approval where you choose.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/towercab-dark.svg">
-  <img src="assets/towercab-light.svg" alt="A Towercab flow: build, review, pull request, checks, merge" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MajidBabaeifar/majidbabaeifar/main/assets/towercab-dark.svg">
+  <img src="https://raw.githubusercontent.com/MajidBabaeifar/majidbabaeifar/main/assets/towercab-light.svg" alt="A Towercab flow: build, review, pull request, checks, merge" width="100%">
 </picture>
 
 ## Skills
